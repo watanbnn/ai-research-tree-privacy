@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Research Tree プライバシーポリシー</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; font: 1rem/1.8 system-ui, sans-serif; }
+  h1 { font-size: 1.5rem; line-height: 1.4; }
+  h2 { font-size: 1.15rem; margin-top: 2.25rem; }
+</style>
+</head>
+<body>
+<h1 id="ai-research-tree-プライバシーポリシー">AI Research Tree
+プライバシーポリシー</h1>
+<p>最終更新: 2026年12月29日</p>
+<p>AI Research
+Tree（以下「本拡張機能」）は、ChatGPTの会話を調査ツリーとしてChromeのサイドパネルに表示する拡張機能です。データの処理と保存は、すべてお使いのブラウザの中で行います。開発者がデータを受け取ることはありません。</p>
+<h2 id="読み取るデータ">読み取るデータ</h2>
+<p>本拡張機能は、同意をいただいた後、サイドパネルを開いている間だけ、<code>https://chatgpt.com</code>のページにある次の内容を読み取ります。</p>
+<ul>
+<li>ページに表示された質問と回答</li>
+<li>会話を見分けるためのID（ページのURLと、ページ内の目印に含まれるもの）</li>
+<li>質問の下書きを入れる時の、入力欄の内容</li>
+</ul>
+<p>パスワード、Cookie、認証情報は読み取りません。ChatGPT以外のサイトの内容も読み取りません。</p>
+<h2 id="使い道">使い道</h2>
+<p>読み取ったデータは、調査ツリーの作成と表示、元の回答への移動、深掘りの質問の下書き、深掘りの回答と論点の関連付けだけに使います。</p>
+<h2 id="保存するデータ">保存するデータ</h2>
+<p>次の内容を、Chromeの拡張機能用の保存領域（<code>chrome.storage.local</code>）に保存します。</p>
+<ul>
+<li>質問の冒頭</li>
+<li>回答の見出しと、箇条書きの1行目</li>
+<li>送信を待っている深掘りの質問文</li>
+<li>論点どうしのつながり、会話の中での順序と位置、一覧の開閉の状態</li>
+<li>会話と、質問と回答の組を見分けるID</li>
+<li>データの扱いに同意したという記録</li>
+</ul>
+<p>回答の全文は保存しません。</p>
+<h2 id="外部への送信と共有">外部への送信と共有</h2>
+<p>本拡張機能は、データを開発者や第三者に送信、販売、共有しません。外部のサーバー、解析ツール、広告を使いません。</p>
+<p>深掘りのボタンを押すと、質問の下書きがChatGPTの入力欄に入ります。本拡張機能が送信することはありません。利用者が自分で送信した内容は、OpenAIの規約とプライバシーポリシーに従って扱われます。</p>
+<h2 id="保存期間と削除">保存期間と削除</h2>
+<p>保存したデータは、利用者が削除するまで残ります。</p>
+<ul>
+<li><strong>会話ごとに消す:</strong>
+その会話を開き、サイドパネルの「ツリーを削除」を押します。</li>
+<li><strong>すべて消す:</strong> Chromeから本拡張機能を削除します。</li>
+</ul>
+<p>どちらの場合も、ChatGPTの会話は消えません。</p>
+<h2 id="限定的な使用について">限定的な使用について</h2>
+<p>本拡張機能は、Chromeウェブストアのユーザーデータに関するポリシー（限定的な使用の要件を含む）に従ってデータを扱います。</p>
+<p>AI Research Tree's use of user data complies with the Chrome Web
+Store User Data Policy, including the Limited Use requirements.</p>
+<h2 id="変更">変更</h2>
+<p>データの扱いを変える場合は、このページを更新し、必要に応じて拡張機能の画面で改めて同意を求めます。</p>
+<h2 id="お問い合わせ">お問い合わせ</h2>
+<p>Chromeウェブストアの本拡張機能のページに記載された連絡先へお願いします。</p>
+<p>本拡張機能は、OpenAIが提供、承認、提携するものではありません。ChatGPTはOpenAIの商標です。</p>
+</body>
+</html>
